@@ -90,7 +90,7 @@ AI for Data Engineering
 
 GitHub:https://github.com/sandeepyadav754
 
-LinkedIn:linkdin.com/in/sandeep-yadav-b250b43b4
+LinkedIn:https://linkdin.com/in/sandeep-yadav-b250b43b4
 
 Email: sandeepydv86023@gmail.com
 
